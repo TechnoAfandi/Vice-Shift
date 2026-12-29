@@ -1,0 +1,39 @@
+{
+  "name": "vice-shift",
+  "productName": "Vice Shift",
+  "version": "1.4.2",
+  "description": "Moves the heavy GTA VI files from a hard drive to an SSD and links them back",
+  "author": "Techno Afandi (https://technoafandi.com/)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.js",
+    "dist": "electron-builder --win portable"
+  },
+  "build": {
+    "appId": "com.technoafandi.viceshift",
+    "files": [
+      "main.js",
+      "preload.js",
+      "guide.json",
+      "lib/**",
+      "renderer/**"
+    ],
+    "win": {
+      "target": "portable",
+      "requestedExecutionLevel": "asInvoker",
+      "icon": "renderer/icon.ico"
+    },
+    "portable": {
+      "artifactName": "ViceShift-${version}.exe",
+      "requestExecutionLevel": "user",
+      "unpackDirName": false
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/TechnoAfandi/Vice-Shift"
+}

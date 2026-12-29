@@ -1,0 +1,34 @@
+{
+  "guide": {
+      "title": "Play GTA VI from a hard drive with only 80 GB free on an SSD",
+      "url": "https://www.reddit.com/user/AK47-u/",
+      "author": "AK47-u"
+  },
+  "folderName": "GTA6_SSD",
+  "minFreeGB": 80,
+  "shaderSpaceGB": 20,
+  "minPagefileGB": 16,
+  "gameFiles": ["levels.rpf", "packs.rpf", "common.rpf", "data.rpf", "audio.rpf"],
+  "options": [
+    {
+      "id": "ttdb", "required": true, "by": "AK47-u",
+      "paths": ["data/ttdb/graphics", "data/ttdb/interiors", "data/ttdb/lighting", "data/ttdb/maps", "data/ttdb/peds", "data/ttdb/props", "data/ttdb/terrain", "data/ttdb/ui", "data/ttdb/vehicles", "data/ttdb/vfx", "data/ttdb/weapons"]
+    },
+    {
+      "id": "packs", "by": "EntertainerReal2796",
+      "paths": ["packs.rpf"]
+    },
+    {
+      "id": "levels", "by": "PuzzleheadedBat6853",
+      "paths": ["levels.rpf"]
+    },
+    {
+      "id": "minigames", "by": "AK47-u",
+      "paths": ["pack/shared_minigame000", "pack/shared_minigame000_bvh4"]
+    },
+    {
+      "id": "pack", "by": "AK47-u",
+      "paths": ["pack/core_bvh4", "pack/core_restofworld", "pack/core_restofworld001", "pack/story000", "pack/story000_bvh4", "pack/story000_restofworld"]
+    }
+  ]
+}

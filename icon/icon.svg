@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#3b1466"/><stop offset=".5" stop-color="#b3246f"/><stop offset=".78" stop-color="#ff7a4d"/></linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff0a0"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+    <clipPath id="box"><rect x="6" y="6" width="244" height="244" rx="54"/></clipPath>
+    <clipPath id="disc"><circle cx="112" cy="132" r="77"/></clipPath>
+  </defs>
+  <g clip-path="url(#box)">
+    <path fill="url(#sky)" d="M0 0h256v256H0z"/>
+    <circle cx="112" cy="132" r="76" fill="url(#sun)"/>
+    <path fill="#d9405f" clip-path="url(#disc)" d="M20 134h190v7H20zM20 156h190v9H20z"/>
+    <path fill="#2a1050" d="M0 180h256v76H0z"/>
+    <path fill="#25e0c8" d="M34 200h92v-16l38 27-38 27v-16H34z"/>
+    <g fill="#170726">
+      <path d="M186 256c8-54 4-104-14-152l12-5c20 48 27 100 24 157z"/>
+      <path d="M178 104c-30-34-66-36-92-12 32-6 60 0 92 12zM178 104c-20-46-50-62-82-58 32 14 54 34 82 58zM178 104c-4-46 12-72 46-82-16 26-26 50-46 82zM178 104c22-36 50-42 82-24-32 0-56 8-82 24zM178 104c34-10 62 2 74 34-22-22-44-32-74-34zM178 104c-30 2-50 22-54 54 16-26 32-42 54-54z"/>
+    </g>
+  </g>
+</svg>
